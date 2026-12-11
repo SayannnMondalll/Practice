@@ -4,7 +4,7 @@
 <html>
 <body>
 <?php
-$result = null;
+$result = null; 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $a = (int)$_POST['a'];
     $b = (int)$_POST['b'];
